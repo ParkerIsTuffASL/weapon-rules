@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "weaponrules",
+  "version": "1.0.0",
+  "name": "Weapon Rules",
+  "environment": "*",
+  "entrypoints": { "main": ["wr.WeaponRules"] },
+  "depends": { "minecraft": "~26.4", "fabric-api": "*", "java": ">=25" }
+}
